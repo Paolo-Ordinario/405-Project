@@ -23,11 +23,14 @@ The full yearly NEISS files are huge (60 to 85 MB each), so I only saved the vol
 * `data/raw/` has the volleyball cases and the NEISS code lookup file
 * `data/processed/volleyball_clean.csv` is the cleaned data
 * `notebooks/01_data_cleaning.ipynb` is the data cleaning
-* `reports/figures/` has the saved charts
+* `notebooks/02_eda_and_stats.ipynb` has the charts and stats tests
+* `reports/figures/` has the saved charts (open `interactive_body_parts.html` in a browser for the interactive one)
 
 ## Running it
 
+Run the notebooks in order (01, then 02).
+
 ```bash
 pip install -r requirements.txt
-jupyter notebook notebooks/01_data_cleaning.ipynb
+jupyter notebook
 ```
