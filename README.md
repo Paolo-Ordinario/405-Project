@@ -24,11 +24,12 @@ The full yearly NEISS files are huge (60 to 85 MB each), so I only saved the vol
 * `data/processed/volleyball_clean.csv` is the cleaned data
 * `notebooks/01_data_cleaning.ipynb` is the data cleaning
 * `notebooks/02_eda_and_stats.ipynb` has the charts and stats tests
+* `notebooks/03_models.ipynb` has the Decision Tree, Logistic Regression, and Random Forest models
 * `reports/figures/` has the saved charts (open `interactive_body_parts.html` in a browser for the interactive one)
 
 ## Running it
 
-Run the notebooks in order (01, then 02).
+Run the notebooks in order (01, 02, then 03).
 
 ```bash
 pip install -r requirements.txt
